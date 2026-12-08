@@ -1,0 +1,5 @@
+# Interfaz y procesamiento de imágenes.
+Pillow
+
+# Clasificación YOLO. Instala primero PyTorch con CUDA si vas a usar GPU.
+ultralytics
